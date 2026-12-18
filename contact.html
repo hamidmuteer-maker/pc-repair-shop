@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اتصل بنا - مركز بابل لصيانة الحواسيب</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">مركز بابل لصيانة الحواسيب</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="about.html">من نحن</a></li>
+        <li><a href="contact.html">اتصل بنا</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" type="button">الوضع الليلي</button>
+  </header>
+
+  <main>
+    <section id="contact-info">
+      <h1>تواصل معنا</h1>
+      <p><strong>العنوان:</strong> الحلة - شارع 40 - مجاور مجمع النور</p>
+      <p><strong>رقم الهاتف:</strong> 07801234567</p>
+    </section>
+
+    <section id="contact-form-section">
+      <h2>أرسل طلب صيانة أو استفسار</h2>
+      <form id="contact-form">
+        <div class="form-group">
+          <label for="name">الاسم الكامل:</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">البريد الإلكتروني:</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="subject">الموضوع:</label>
+          <input type="text" id="subject" name="subject" required>
+        </div>
+
+        <div class="form-group">
+          <label for="message">الرسالة / وصف العطل:</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+
+        <button type="submit" class="btn">إرسال الطلب</button>
+      </form>
+      <p id="form-status"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>جميع الحقوق محفوظة &copy; 2026 مركز بابل لصيانة الحواسيب</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
